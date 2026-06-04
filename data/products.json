@@ -1,0 +1,603 @@
+[
+  {
+    "category": "Fırınlar",
+    "slug": "urun28.htm",
+    "code": "PF-4",
+    "name": "PF-4 Pizza Fırını",
+    "summary": "4 tepsili, taban tuğlalı profesyonel pizza fırını.",
+    "image": "_3031258.jpg",
+    "source_image": "jpg/_3031258.jpg",
+    "featured": true,
+    "specs": {
+      "Dış ölçü": "90 x 65 x 40 cm",
+      "İç ölçü": "50 x 50 cm",
+      "Tepsi ölçüsü": "R=24, 4 tepsi",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 4500 W",
+      "Ağırlık": "50 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun27.htm",
+    "code": "PF-6",
+    "name": "PF-6 Pizza Fırını",
+    "summary": "6 tepsili profesyonel pizza fırını.",
+    "image": "_3031262.jpg",
+    "source_image": "jpg/_3031262.jpg",
+    "specs": {
+      "Dış ölçü": "112 x 65 x 40 cm",
+      "İç ölçü": "74 x 50 cm",
+      "Tepsi ölçüsü": "R=24, 6 tepsi",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 5000 W",
+      "Ağırlık": "60 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun26.htm",
+    "code": "PF-6",
+    "name": "PF-6 Büyük Pizza Fırını Modüler Tip",
+    "summary": "Derin hazneli, modüler tip büyük pizza fırını.",
+    "image": "_3031251.jpg",
+    "source_image": "jpg/_3031251.jpg",
+    "specs": {
+      "Dış ölçü": "112 x 80 x 40 cm",
+      "İç ölçü": "74 x 65 cm",
+      "Tepsi ölçüsü": "R=30, 4 tepsi",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 6000 W",
+      "Ağırlık": "70 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun25.htm",
+    "code": "PF-8",
+    "name": "PF-8 Pizza Fırını",
+    "summary": "Çift katlı, 8 tepsi kapasiteli pizza fırını.",
+    "image": "_3031255.jpg",
+    "source_image": "jpg/_3031255.jpg",
+    "specs": {
+      "Dış ölçü": "90 x 65 x 75 cm",
+      "İç ölçü": "(50 x 50) x 2 cm",
+      "Tepsi ölçüsü": "R=24, 4+2 tepsi",
+      "Termostat": "50-400 C x 2",
+      "Elektrik gücü": "380 V, 4500 W x 2",
+      "Ağırlık": "90 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun23.htm",
+    "code": "PF-12",
+    "name": "PF-12 Büyük Pizza Fırını Modüler Tip",
+    "summary": "Derin iç hacimli, çift katlı modüler pizza fırını.",
+    "image": "_3031231.jpg",
+    "source_image": "jpg/_3031231.jpg",
+    "specs": {
+      "Dış ölçü": "112 x 80 x 75 cm",
+      "İç ölçü": "(74 x 65) x 2 cm",
+      "Tepsi ölçüsü": "R=30, 4+4 tepsi",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 6000+6000 W",
+      "Ağırlık": "130 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun24.htm",
+    "code": "PF-12",
+    "name": "PF-12 Büyük Pizza Fırını",
+    "summary": "12 tepsi kapasiteli, çift katlı profesyonel pizza fırını.",
+    "image": "_3031234.jpg",
+    "source_image": "jpg/_3031234.jpg",
+    "specs": {
+      "Dış ölçü": "112 x 65 x 75 cm",
+      "İç ölçü": "74 x 50 cm",
+      "Tepsi ölçüsü": "R=24, 6 tepsi x 2",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 5000+5000 W",
+      "Ağırlık": "110 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun21.htm",
+    "code": "PF-145",
+    "name": "PF-145 Pizza Fırını Dijital",
+    "summary": "Dijital termostatlı modüler tip pizza fırını.",
+    "image": "_3031250.jpg",
+    "source_image": "jpg/_3031250.jpg",
+    "specs": {
+      "Dış ölçü": "148 x 110 x 40 cm",
+      "İç ölçü": "95 x 90 cm",
+      "Termostat": "Dijital, 50-400 C",
+      "Elektrik gücü": "380 V, 9000 W",
+      "Ağırlık": "170 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun22.htm",
+    "code": "PF-145",
+    "name": "PF-145 Pizza Fırını",
+    "summary": "Modüler tip yüksek kapasiteli pizza fırını.",
+    "image": "_3031226.jpg",
+    "source_image": "jpg/_3031226.jpg",
+    "specs": {
+      "Dış ölçü": "145 x 110 x 40 cm",
+      "İç ölçü": "95 x 90 cm",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 9000+9000+9000 W",
+      "Ağırlık": "170 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun20.htm",
+    "code": "PF-160",
+    "name": "PF-160 Pizza Fırını Modüler Tip",
+    "summary": "Geniş pişirme yüzeyli modüler pizza fırını.",
+    "image": "_3031220.jpg",
+    "source_image": "jpg/_3031220.jpg",
+    "specs": {
+      "Dış ölçü": "160 x 110 x 40 cm",
+      "İç ölçü": "112 x 90 cm",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 10000+10000 W",
+      "Ağırlık": "190 kg"
+    }
+  },
+  {
+    "category": "Fırınlar",
+    "slug": "urun19.htm",
+    "code": "PF-190",
+    "name": "PF-190 Pizza Fırını",
+    "summary": "Çok amaçlı, taban tuğlalı büyük pizza fırını.",
+    "image": "_3031217.jpg",
+    "source_image": "jpg/_3031217.jpg",
+    "specs": {
+      "Dış ölçü": "194 x 110 x 40 cm",
+      "İç ölçü": "145 x 90 cm",
+      "Termostat": "50-400 C",
+      "Elektrik gücü": "380 V, 11000+11000 W",
+      "Ağırlık": "210 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun18.htm",
+    "code": "SE 301",
+    "name": "SE 301 Tek Kapaklı Kontaktgrill",
+    "summary": "Tek kapaklı profesyonel kontakt grill.",
+    "image": "_3031282.jpg",
+    "source_image": "jpg/_3031282.jpg",
+    "featured": true,
+    "specs": {
+      "Dış ölçü": "37 x 45 x 31 cm",
+      "Döküm ölçüsü": "32 x 25 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1500 W",
+      "Ağırlık": "29 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun16.htm",
+    "code": "SE 607",
+    "name": "SE 607 Tek Kapaklı Kontaktgrill Mini",
+    "summary": "Kompakt ölçülü tek kapaklı kontakt grill.",
+    "image": "_3031266.jpg",
+    "source_image": "jpg/_3031266.jpg",
+    "specs": {
+      "Dış ölçü": "30 x 40 x 25 cm",
+      "Döküm ölçüsü": "25 x 25 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1300 W",
+      "Ağırlık": "19 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun15.htm",
+    "code": "SE 401",
+    "name": "SE 401 Çift Kapaklı Kontaktgrill",
+    "summary": "Çift kapaklı yüksek kapasiteli kontakt grill.",
+    "image": "_3031284.jpg",
+    "source_image": "jpg/_3031284.jpg",
+    "specs": {
+      "Dış ölçü": "51 x 50 x 30 cm",
+      "Döküm ölçüsü": "48 x 30 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2800 W",
+      "Ağırlık": "43 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun13.htm",
+    "code": "SE 402",
+    "name": "SE 402 Çift Kapaklı Kontaktgrill Düz-Hamburger",
+    "summary": "Düz döküm yüzeyli çift kapaklı hamburger grill.",
+    "image": "_3031278.jpg",
+    "source_image": "jpg/_3031278.jpg",
+    "specs": {
+      "Dış ölçü": "51 x 50 x 30 cm",
+      "Döküm ölçüsü": "48 x 30 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2850 W",
+      "Ağırlık": "47 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun10.htm",
+    "code": "SE 610",
+    "name": "SE 610 Çift Kapaklı Kontaktgrill Mini",
+    "summary": "Mini sınıfta çift kapaklı kontakt grill.",
+    "image": "_3031269.jpg",
+    "source_image": "jpg/_3031269.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 45 x 30 cm",
+      "Döküm ölçüsü": "44 x 25 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2500 W",
+      "Ağırlık": "36 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun12.htm",
+    "code": "SE 620",
+    "name": "SE 620 Çift Kapaklı Kontaktgrill Düz-Hamburger",
+    "summary": "Düz yüzeyli mini çift kapaklı kontakt grill.",
+    "image": "_3031277.jpg",
+    "source_image": "jpg/_3031277.jpg",
+    "specs": {
+      "Dış ölçü": "49 x 45 x 30 cm",
+      "Döküm ölçüsü": "44 x 25 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2500 W",
+      "Ağırlık": "39 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun17.htm",
+    "code": "SE 501",
+    "name": "SE 501 Büyük Tek Kapaklı Kontaktgrill",
+    "summary": "Büyük döküm yüzeyli tek kapaklı kontakt grill.",
+    "image": "_3031280.jpg",
+    "source_image": "jpg/_3031280.jpg",
+    "featured": true,
+    "specs": {
+      "Dış ölçü": "50 x 50 x 35 cm",
+      "Döküm ölçüsü": "45 x 30 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2700 W",
+      "Ağırlık": "39 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun14.htm",
+    "code": "SE 502",
+    "name": "SE 502 Büyük Tek Kapaklı Kontaktgrill Düz-Hamburger",
+    "summary": "Büyük tek kapaklı, düz yüzeyli hamburger kontakt grill.",
+    "image": "_3031276.jpg",
+    "source_image": "jpg/_3031276.jpg",
+    "specs": {
+      "Dış ölçü": "50 x 50 x 35 cm",
+      "Döküm ölçüsü": "45 x 30 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 2700 W",
+      "Ağırlık": "45 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun30.htm",
+    "code": "SE 2000",
+    "name": "SE 2000 2 Kapaklı Special Kontaktgrill",
+    "summary": "Special seri çift kapaklı profesyonel grill.",
+    "image": "_3031299.jpg",
+    "source_image": "jpg/_3031299.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 45 cm",
+      "İç ölçü": "60 x 45 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "380 V, 4000 W",
+      "Ağırlık": "60 kg"
+    }
+  },
+  {
+    "category": "Pişirici Griller",
+    "slug": "urun29.htm",
+    "code": "SE 1000",
+    "name": "SE 1000 3 Kapaklı Special Kontaktgrill",
+    "summary": "Special seri üç kapaklı yüksek kapasiteli grill.",
+    "image": "_3031297.jpg",
+    "source_image": "jpg/_3031297.jpg",
+    "specs": {
+      "Dış ölçü": "80 x 60 x 45 cm",
+      "İç ölçü": "80 x 45 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "380 V, 5200 W",
+      "Ağırlık": "80 kg"
+    }
+  },
+  {
+    "category": "Kornet Makineleri",
+    "slug": "urun44.htm",
+    "code": "SE 702",
+    "name": "SE 702 Kornet Makinesi",
+    "summary": "Profesyonel kornet üretimi için döküm yüzeyli makine.",
+    "image": "_3031288.jpg",
+    "source_image": "jpg/_3031288.jpg",
+    "featured": true,
+    "specs": {
+      "Dış ölçü": "27 x 40 x 25 cm",
+      "Döküm ölçüsü": "25 x 25 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1500 W",
+      "Ağırlık": "15 kg"
+    }
+  },
+  {
+    "category": "Kornet Makineleri",
+    "slug": "urun45.htm",
+    "code": "SE 702/Mini",
+    "name": "SE 702/Mini Kornet Makinesi",
+    "summary": "Kompakt ölçülü profesyonel kornet makinesi.",
+    "image": "_3031290.jpg",
+    "source_image": "jpg/_3031290.jpg",
+    "specs": {
+      "Dış ölçü": "23 x 35 x 25 cm",
+      "Döküm ölçüsü": "20 x 20 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1300 W",
+      "Ağırlık": "13 kg"
+    }
+  },
+  {
+    "category": "Waffle Makineleri",
+    "slug": "urun999.htm",
+    "code": "SE 900",
+    "name": "SE 900 Mini Waffle",
+    "summary": "Türkiye'de bir ilk olarak sunulan mini waffle makinesi.",
+    "image": "999_1s.jpg",
+    "source_image": "jpg/999_1s.jpg",
+    "featured": true,
+    "specs": {
+      "Dış ölçü / çap": "40 cm",
+      "Döküm ölçüsü / çap": "19 cm",
+      "Termostat": "50-300 C",
+      "Elektrik gücü": "230 V, 1300 W",
+      "Ağırlık": "5,6 kg"
+    }
+  },
+  {
+    "category": "Waffle Makineleri",
+    "slug": "urun09.htm",
+    "code": "SE 700",
+    "name": "SE 700 Kare Waffle",
+    "summary": "Kare döküm yüzeyli profesyonel waffle makinesi.",
+    "image": "_3031292.jpg",
+    "source_image": "jpg/_3031292.jpg",
+    "specs": {
+      "Dış ölçü": "27 x 40 x 25 cm",
+      "Döküm ölçüsü": "22 x 18 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1500 W",
+      "Ağırlık": "15 kg"
+    }
+  },
+  {
+    "category": "Waffle Makineleri",
+    "slug": "urun40.htm",
+    "code": "SE 701",
+    "name": "SE 701 Çiçek Waffle",
+    "summary": "Çiçek formunda döküm yüzeyli waffle makinesi.",
+    "image": "SE701.jpg",
+    "source_image": "eng/jpg/SE701.jpg",
+    "specs": {
+      "Dış ölçü": "27 x 40 x 25 cm",
+      "Döküm ölçüsü": "22 x 18 cm",
+      "Termostat": "50-320 C",
+      "Elektrik gücü": "230 V, 1500 W",
+      "Ağırlık": "15 kg"
+    }
+  },
+  {
+    "category": "Waffle Makineleri",
+    "slug": "urun41.htm",
+    "code": "SE 801",
+    "name": "SE 801 Çiftli Waffle",
+    "summary": "Çift döküm yüzeyli profesyonel waffle makinesi.",
+    "image": "SE801.jpg",
+    "source_image": "jpg/SE801.jpg",
+    "specs": {
+      "Dış ölçü": "52 x 40 x 25 cm",
+      "Döküm ölçüsü": "(22 x 18) x 2 cm",
+      "Termostat": "(50-320 C) x 2",
+      "Elektrik gücü": "230 V, 1500+1500 W",
+      "Ağırlık": "30 kg"
+    }
+  },
+  {
+    "category": "Izgaralar",
+    "slug": "urun06.htm",
+    "code": "Lavtaşlı",
+    "name": "Lavtaşlı Izgara",
+    "summary": "Gazlı lavtaşlı profesyonel ızgara.",
+    "image": "_3031312.jpg",
+    "source_image": "jpg/_3031312.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 27 cm",
+      "Yakıt": "Gazlı"
+    }
+  },
+  {
+    "category": "Izgaralar",
+    "slug": "urun07.htm",
+    "code": "Elektrikli",
+    "name": "Elektrikli Izgara",
+    "summary": "Elektrikli profesyonel set üstü ızgara.",
+    "image": "_3031310.jpg",
+    "source_image": "jpg/_3031310.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 27 cm",
+      "Elektrik gücü": "380 V, 9000 W"
+    }
+  },
+  {
+    "category": "Izgaralar",
+    "slug": "urun007.htm",
+    "code": "Elektrikli",
+    "name": "Elektrikli Izgara Kompakt",
+    "summary": "Kompakt elektrikli profesyonel ızgara.",
+    "image": "_3031310_.jpg",
+    "source_image": "jpg/_3031310_.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "380 V, 4500 W"
+    }
+  },
+  {
+    "category": "Ocaklar",
+    "slug": "urun05.htm",
+    "code": "LPG",
+    "name": "LPG Set Üstü Ocak",
+    "summary": "Kompakt set üstü LPG ocak.",
+    "image": "_3031309_tek.jpg",
+    "source_image": "eng/jpg/_3031309_tek.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Yakıt": "LPG"
+    }
+  },
+  {
+    "category": "Ocaklar",
+    "slug": "urun005.htm",
+    "code": "LPG",
+    "name": "LPG Set Üstü Ocak Geniş",
+    "summary": "Geniş set üstü LPG ocak.",
+    "image": "_3031309.jpg",
+    "source_image": "eng/jpg/_3031309.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 27 cm",
+      "Yakıt": "LPG"
+    }
+  },
+  {
+    "category": "Ocaklar",
+    "slug": "urun08.htm",
+    "code": "Elektrikli",
+    "name": "Elektrikli Set Üstü 2 Ocak",
+    "summary": "İki gözlü elektrikli set üstü ocak.",
+    "image": "_3031315.jpg",
+    "source_image": "eng/jpg/_3031315.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "220 V, 4000 W"
+    }
+  },
+  {
+    "category": "Fritözler",
+    "slug": "urun04.htm",
+    "code": "Tekli",
+    "name": "Tekli Fritöz",
+    "summary": "Tek hazneli profesyonel fritöz.",
+    "image": "_3031311.jpg",
+    "source_image": "jpg/_3031311.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "380 V, 4500 W",
+      "Yağ kapasitesi": "7 lt"
+    }
+  },
+  {
+    "category": "Fritözler",
+    "slug": "urun03.htm",
+    "code": "Çiftli",
+    "name": "Çiftli Fritöz",
+    "summary": "Çift hazneli profesyonel fritöz.",
+    "image": "_3031308.jpg",
+    "source_image": "jpg/_3031308.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 27 cm",
+      "Elektrik gücü": "380 V, 9000 W",
+      "Yağ kapasitesi": "7+7 lt"
+    }
+  },
+  {
+    "category": "Muhafazalar",
+    "slug": "urun33.htm",
+    "code": "Set Üstü",
+    "name": "Set Üstü Hamburger Muhafaza",
+    "summary": "Hamburger servis sıcaklığını koruyan set üstü muhafaza.",
+    "image": "_3031313.jpg",
+    "source_image": "jpg/_3031313.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "220 V, 800 W",
+      "Ağırlık": "60 kg"
+    }
+  },
+  {
+    "category": "Muhafazalar",
+    "slug": "urun34.htm",
+    "code": "Set Üstü",
+    "name": "Set Üstü Patates Muhafaza",
+    "summary": "Patates servis sıcaklığını koruyan set üstü muhafaza.",
+    "image": "_3031314.jpg",
+    "source_image": "jpg/_3031314.jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "220 V, 800 W",
+      "Ağırlık": "60 kg"
+    }
+  },
+  {
+    "category": "Bainmarieler",
+    "slug": "urun31.htm",
+    "code": "Bainmarie",
+    "name": "Bainmarie 60",
+    "summary": "60 cm profesyonel bainmarie ünitesi.",
+    "image": "_3031316.jpg",
+    "source_image": "jpg/_3031316.jpg",
+    "specs": {
+      "Dış ölçü": "60 x 60 x 27 cm",
+      "Elektrik gücü": "220 V, 2500 W"
+    }
+  },
+  {
+    "category": "Bainmarieler",
+    "slug": "urun11.htm",
+    "code": "Bainmarie",
+    "name": "Bainmarie 40",
+    "summary": "40 cm kompakt profesyonel bainmarie ünitesi.",
+    "image": "_3031316-1.jpg",
+    "source_image": "jpg/_3031316(1).jpg",
+    "specs": {
+      "Dış ölçü": "40 x 60 x 27 cm",
+      "Elektrik gücü": "220 V, 1500 W"
+    }
+  },
+  {
+    "category": "Komple Set",
+    "slug": "urun02.htm",
+    "code": "Snack Line",
+    "name": "Snack Line Komple Mutfak Seti",
+    "summary": "Fast-food ve snack servisleri için komple mutfak seti.",
+    "image": "_3031304.jpg",
+    "source_image": "jpg/_3031304.jpg",
+    "featured": true,
+    "specs": {
+      "Ürün tipi": "Komple mutfak seti",
+      "Kullanım alanı": "Snack ve fast-food servisleri"
+    }
+  }
+]
